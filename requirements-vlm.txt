@@ -1,0 +1,8 @@
+# Separate GPU worker (Python 3.11, CUDA 12.8).
+# Use the matching PyTorch CUDA wheel index. Keep this apart from requirements.txt.
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+transformers==5.24.1
+accelerate==1.16.0
+Pillow==13.0.0
+numpy==2.4.6

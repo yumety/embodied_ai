@@ -1,0 +1,27 @@
+{
+  "counts": {
+    "red": {
+      "episodes": 15,
+      "successes": 15
+    },
+    "green": {
+      "episodes": 15,
+      "successes": 15
+    },
+    "blue": {
+      "episodes": 15,
+      "successes": 15
+    }
+  },
+  "reference": "seeded initial XY, target cubes only",
+  "overview": {
+    "detections": 45,
+    "mean_mm": 0.19755591659162203,
+    "max_mm": 0.3967045666366142
+  },
+  "alignment": {
+    "detections": 45,
+    "mean_mm": 0.06888074943133651,
+    "max_mm": 0.22115000942703872
+  }
+}

@@ -1,0 +1,43 @@
+<mujoco model="Panda tabletop">
+  <compiler angle="radian" inertiafromgeom="auto"/>
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <visual>
+    <global offwidth="1440" offheight="1080"/>
+    <quality shadowsize="4096" offsamples="4"/>
+    <map znear="0.006" zfar="8" shadowscale="1"/>
+    <headlight ambient=".39 .39 .42" diffuse=".24 .24 .24" specular=".12 .12 .12"/>
+  </visual>
+  <asset>
+    <material name="worktop" rgba=".75 .73 .68 1" specular=".18" shininess=".45"/>
+    <material name="frame" rgba=".13 .18 .24 1" specular=".35"/>
+    <material name="rim" rgba="1 .57 .085 1" specular=".18"/>
+    <material name="liner" rgba="1 .83 .5 1" specular=".08"/>
+    <material name="floor" rgba=".12 .16 .22 1" specular=".05"/>
+  </asset>
+  <worldbody>
+    <light pos=".3 -.6 1.7" dir="0 .32 -1" diffuse=".37 .36 .34"
+           specular=".2 .2 .2" cutoff="39" exponent="5" attenuation="1 0 0"/>
+    <light directional="true" pos="-.4 .9 1.2" dir=".3 -.4 -1" castshadow="false"
+           diffuse=".22 .24 .28" specular=".1 .1 .1"/>
+    <camera name="global" pos="1.48 -.91 1.02" mode="targetbody" target="focus" fovy="41"/>
+    <body name="focus" pos=".315 0 .255"/>
+    <geom type="plane" size="0 0 .1" pos="0 0 -.74" material="floor"/>
+    <body name="table">
+      <geom name="surface" type="box" pos=".30 0 -.020" size=".47 .45 .020"
+            material="worktop" friction="1 .005 .0001"/>
+      <geom type="box" pos=".30 0 -.065" size=".465 .445 .025" material="frame"/>
+      <geom type="box" pos="-.10 -.38 -.415" size=".035 .035 .325" material="frame"/>
+      <geom type="box" pos="-.10  .38 -.415" size=".035 .035 .325" material="frame"/>
+      <geom type="box" pos=" .70 -.38 -.415" size=".035 .035 .325" material="frame"/>
+      <geom type="box" pos=" .70  .38 -.415" size=".035 .035 .325" material="frame"/>
+    </body>
+    <body name="tray" pos=".46 .28 0">
+      <geom name="tray_floor" type="box" size=".11 .11 .006" pos="0 0 .006" material="liner"/>
+      <geom type="box" size=".11 .005 .033" pos="0 .105 .033" material="rim"/>
+      <geom type="box" size=".11 .005 .033" pos="0 -.105 .033" material="rim"/>
+      <geom type="box" size=".005 .10 .033" pos=".105 0 .033" material="rim"/>
+      <geom type="box" size=".005 .10 .033" pos="-.105 0 .033" material="rim"/>
+    </body>
+  </worldbody>
+  <actuator/>
+</mujoco>

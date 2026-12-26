@@ -1,0 +1,32 @@
+# Python environments and local tools
+__pycache__/
+*.py[cod]
+.venv*
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.secrets/
+
+# Generated outputs and model files. Curated examples live in evidence/.
+/runs/
+/preview/
+/models/
+/checkpoints/
+/wandb/
+*.safetensors
+*.ckpt
+*.pt
+*.pth

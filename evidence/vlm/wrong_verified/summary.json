@@ -1,0 +1,9 @@
+{
+  "controller": "vlm",
+  "perception": "opencv_rgb",
+  "episodes": 15,
+  "successes": 12,
+  "success_rate": 0.8,
+  "mean_score": 80.0,
+  "mean_actions": 13.933333333333334
+}
